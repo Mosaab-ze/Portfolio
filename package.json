@@ -1,0 +1,36 @@
+{
+  "name": "mosab-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.102.8",
+    "@react-three/fiber": "^8.15.19",
+    "@types/node": "^20.12.7",
+    "@types/react": "^18.3.6",
+    "@types/react-dom": "^18.3.5",
+    "autoprefixer": "^10.4.19",
+    "clsx": "^2.1.1",
+    "framer-motion": "^10.18.0",
+    "gsap": "^3.12.2",
+    "lucide-react": "^0.368.0",
+    "maath": "^0.10.8",
+    "next": "^14.2.0",
+    "postcss": "^8.4.38",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwind-merge": "^2.3.0",
+    "tailwindcss": "^3.4.3",
+    "three": "^0.160.0",
+    "typescript": "^5.4.5"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.0"
+  }
+}
