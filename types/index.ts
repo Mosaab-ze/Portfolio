@@ -17,6 +17,7 @@ export interface Project {
   technologies: string[];
   github?: string;
   demo?: string;
+  download?: string;
   featured: boolean;
   role: string;
 }
