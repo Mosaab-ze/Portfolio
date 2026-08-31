@@ -20,16 +20,35 @@ export const PORTFOLIO_DATA = {
   about: {
     title: 'About Me',
     paragraphs: [
-      'I\'m a passionate Software Engineering student at ESISA in Fez, Morocco, dedicated to crafting elegant solutions to complex problems. With a strong foundation in computer science principles and hands-on experience across the full stack, I thrive in creating applications that blend technical excellence with user-centric design.',
-      'My journey into tech started with a curiosity about how things work under the hood. Today, I\'m fascinated by the intersection of artificial intelligence, web development, and system design. I believe great software comes from understanding both the technology and the people who use it.',
-      'When I\'m not coding, you\'ll find me exploring new technologies, contributing to open-source projects, or mentoring fellow students. I\'m a strong believer in continuous learning and growing together as a community.',
+      'I\'m a Software Engineering student at ESISA in Fez, Morocco, focused on building reliable digital products and secure systems. I combine a practical full-stack foundation with a disciplined approach to problem-solving, usability, and continuous improvement.',
+      'I\'m especially passionate about cybersecurity: understanding how systems are attacked, identifying weaknesses, and designing stronger defenses. Alongside web development and AI, I enjoy exploring network security, ethical hacking, and security awareness.',
+      'My goal is to grow into an engineer who creates technology people can trust. I stay curious, learn by building, and look for opportunities to turn complex security and software challenges into clear, useful solutions.',
     ],
     stats: [
       { label: 'Projects Built', value: '15+', icon: '📦' },
       { label: 'Technologies', value: '20+', icon: '⚙️' },
       { label: 'GitHub Contributions', value: '500+', icon: '📊' },
     ],
-    tags: ['Team Player', 'Fast Learner', 'Problem Solver', 'Open Source Enthusiast', 'Tech Communicator'],
+    tags: ['Cybersecurity', 'Ethical Hacking', 'Secure Development', 'Problem Solver', 'Continuous Learner'],
+  },
+
+  certificates: {
+    title: 'Certificates & Credentials',
+    subtitle: 'Cybersecurity training and verified learning milestones.',
+    featured: [
+      { title: 'Ethical Hacker', issuer: 'Cisco Networking Academy', image: '/certificates/ethical-hacker.png', certificate: '/certificates/ethical-hacker-certificate.pdf', accent: 'cyan' },
+      { title: 'Introduction to Cybersecurity', issuer: 'Cisco Networking Academy', image: '/certificates/introduction-to-cybersecurity.png', certificate: '/certificates/introduction-to-cybersecurity-certificate.pdf', accent: 'lime' },
+    ],
+    archive: [
+      { title: 'Cyber 101', file: '/certificates/cyber101.pdf' },
+      { title: 'Cyberini: Comment se fait pirater', file: '/certificates/cyberini-comment-se-fait-pirater.pdf' },
+      { title: 'Cyberini', file: '/certificates/cyberini.pdf' },
+      { title: 'Ethical Hacker', file: '/certificates/ethical-hacker-certificate.pdf' },
+      { title: 'Ethical Hacker — Update', file: '/certificates/ethical-hacker-update.pdf' },
+      { title: 'Introduction to Cybersecurity — Update', file: '/certificates/introduction-to-cybersecurity-certificate.pdf' },
+      { title: 'Introduction à la sensibilisation à la cybersécurité', file: '/certificates/introduction-sensibilisation-cybersecurite.pdf' },
+      { title: 'Introduction to Cybersecurity', file: '/certificates/introduction-to-cybersecurity-full.pdf' },
+    ],
   },
 
   skills: {
@@ -211,6 +230,7 @@ export const PORTFOLIO_DATA = {
     { label: 'About', href: '#about' },
     { label: 'Skills', href: '#skills' },
     { label: 'Education', href: '#education' },
+    { label: 'Certificates', href: '#certificates' },
     { label: 'Projects', href: '#projects' },
     { label: 'Contact', href: '#contact' },
   ],
