@@ -34,20 +34,16 @@ export const PORTFOLIO_DATA = {
 
   certificates: {
     title: 'Certificates & Credentials',
-    subtitle: 'Cybersecurity training and verified learning milestones.',
-    featured: [
-      { title: 'Ethical Hacker', issuer: 'Cisco Networking Academy', image: '/certificates/ethical-hacker.png', certificate: '/certificates/ethical-hacker-certificate.pdf', accent: 'cyan' },
-      { title: 'Introduction to Cybersecurity', issuer: 'Cisco Networking Academy', image: '/certificates/introduction-to-cybersecurity.png', certificate: '/certificates/introduction-to-cybersecurity-certificate.pdf', accent: 'lime' },
-    ],
-    archive: [
-      { title: 'Cyber 101', file: '/certificates/cyber101.pdf' },
-      { title: 'Cyberini: Comment se fait pirater', file: '/certificates/cyberini-comment-se-fait-pirater.pdf' },
-      { title: 'Cyberini', file: '/certificates/cyberini.pdf' },
-      { title: 'Ethical Hacker', file: '/certificates/ethical-hacker-certificate.pdf' },
-      { title: 'Ethical Hacker — Update', file: '/certificates/ethical-hacker-update.pdf' },
-      { title: 'Introduction to Cybersecurity — Update', file: '/certificates/introduction-to-cybersecurity-certificate.pdf' },
-      { title: 'Introduction à la sensibilisation à la cybersécurité', file: '/certificates/introduction-sensibilisation-cybersecurite.pdf' },
-      { title: 'Introduction to Cybersecurity', file: '/certificates/introduction-to-cybersecurity-full.pdf' },
+    subtitle: 'A collection of cybersecurity learning milestones. Browse the credentials and open the originals.',
+    credentials: [
+      { title: 'Ethical Hacker', issuer: 'Cisco Networking Academy', image: '/certificates/ethical-hacker-certificate.png', accent: 'cyan', category: 'Ethical Hacking' },
+      { title: 'Introduction to Cybersecurity', issuer: 'Cisco Networking Academy', image: '/certificates/introduction-to-cybersecurity-full.png', accent: 'lime', category: 'Cybersecurity Foundations' },
+      { title: 'Cyber 101', issuer: 'Cybersecurity Training', image: '/certificates/cyber101.png', accent: 'purple', category: 'Foundations' },
+      { title: 'Cyberini', issuer: 'Cyberini', image: '/certificates/cyberini.png', accent: 'blue', category: 'Cybersecurity' },
+      { title: 'Comment se fait pirater', issuer: 'Cyberini', image: '/certificates/cyberini-comment-se-fait-pirater.png', accent: 'pink', category: 'Security Awareness' },
+      { title: 'Ethical Hacker — Update', issuer: 'Cisco Networking Academy', image: '/certificates/ethical-hacker-update.png', accent: 'cyan', category: 'Ethical Hacking' },
+      { title: 'Introduction to Cybersecurity — Update', issuer: 'Cisco Networking Academy', image: '/certificates/introduction-to-cybersecurity-certificate.png', accent: 'lime', category: 'Cybersecurity Foundations' },
+      { title: 'Sensibilisation à la cybersécurité', issuer: 'Cybersecurity Training', image: '/certificates/introduction-sensibilisation-cybersecurite.png', accent: 'blue', category: 'Security Awareness' },
     ],
   },
 
